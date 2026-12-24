@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>【限定公開】AI制作スタジオOS 実演ウェビナー（35分）</title>
+  <title>実演動画は準備中です｜AI Creator Studio</title>
+  <meta name="robots" content="noindex" />
   <style>
     :root {
       --bg: #070911; --card: #101526; --border: rgba(255,255,255,0.10);
@@ -41,62 +42,18 @@
 </head>
 <body>
   <div class="container">
-    <span class="tag">RECORDED DEMO WEBINAR / LINE登録者限定</span>
-    <h1>プロンプト勉強はもう不要。<br>「AI制作スタジオOS」実働デモ＆収益化ロードマップ（35分）</h1>
-    <p class="lead">
-      YouTube Live / Zoomで収録した実画面デモのアーカイブです。競合10chの倍勝率抽出から、1コマンド環境構築・動画生成・品質ゲート通過・24時間LINE AI伴走Botの動作までノーカットで公開しています。
-    </p>
-
-    <div class="video-shell" id="video-slot">
-      <div class="play-circle">▶</div>
-      <div style="font-weight:800;font-size:1.05rem;">実演ウェビナー録画（YouTube限定公開 / Vimeo 埋め込み枠）</div>
-      <div style="color:var(--muted);font-size:.86rem;margin-top:6px;">初回収録後、この枠に <code>&lt;iframe&gt;</code> を1行貼るだけで常時オートウェビナー稼働します</div>
-    </div>
-
-    <div class="chapters">
-      <div class="ch">
-        <div class="ch-time">00:00 – 10:00</div>
-        <h3>① 下請けを捨ててオーナー収益を取る構造</h3>
-        <p>非属人SNS収益化（Track A）とオリジナル2D IP直販（Track B）の収益モデル比較。</p>
-      </div>
-      <div class="ch">
-        <div class="ch-time">10:00 – 25:00</div>
-        <h3>② 実画面ライブデモ（1コマンド稼働）</h3>
-        <p><code>studio_run.py</code> / 品質ゲート / -11 LUFS自動音響 / 24h AI伴走Botの実動を公開。</p>
-      </div>
-      <div class="ch">
-        <div class="ch-time">25:00 – 35:00</div>
-        <h3>③ 90日ロードマップ＆先行モニター案内</h3>
-        <p>初期環境構築から初収益・継続スケールまでのステップとサポート範囲。</p>
-      </div>
-    </div>
+    <span class="tag">準備中</span>
+    <h1>実演動画は準備中です</h1>
+    <p class="lead">制作の流れを画面でお見せする動画を、これから収録します。公開しましたら、公式LINEでお知らせします。</p>
 
     <div class="offer" id="offer">
-      <span class="tag">ENROLLMENT / 先行モニター受付</span>
-      <h2 style="margin:12px 0 8px;">academy-studio-kit一式＋24時間LINE AI伴走Botで今すぐ始める</h2>
-      <p class="lead" style="margin:0 auto;">決済完了と同時にLINEへキット一式＆受講ポータルが自動納品されます（Stripe安全決済・UTAGE不要の自社直結システム）。</p>
+      <h2 style="margin:0 0 8px;">先に無料特典をご覧ください</h2>
+      <p class="lead" style="margin:0 auto;">競合10チャンネルを比べるCSVシートと、5ステップの構成図です。</p>
       <div class="btn-row">
-        <a class="btn-primary js-cta" href="https://buy.stripe.com/REPLACE_WITH_STRIPE_CHECKOUT">Stripeで今すぐ申し込む（即時納品）→</a>
-        <a class="btn-secondary js-cta" href="https://lin.ee/ZsuT0Ei">LINEで個別相談・質問する</a>
+        <a class="btn-primary" href="../gifts/track_a/index.html">無料特典を開く →</a>
+        <a class="btn-secondary" href="https://lin.ee/ZsuT0Ei">公式LINEで質問する</a>
       </div>
     </div>
   </div>
-
-  <script>
-    (function() {
-      const qs = window.location.search;
-      if (!qs) return;
-      const incoming = new URLSearchParams(qs);
-      document.querySelectorAll('.js-cta').forEach((el) => {
-        try {
-          const u = new URL(el.href, window.location.href);
-          ['track', 'utm_source', 'utm_medium', 'utm_campaign', 'ref'].forEach((k) => {
-            if (incoming.get(k) && !u.searchParams.get(k)) u.searchParams.set(k, incoming.get(k));
-          });
-          el.href = u.toString();
-        } catch (_) {}
-      });
-    })();
-  </script>
 </body>
 </html>
